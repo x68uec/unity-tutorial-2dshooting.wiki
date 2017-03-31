@@ -8,6 +8,6 @@
 - [6.タイマー表示](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/6.%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E8%A1%A8%E7%A4%BA)
 
 # 基本講座
-- [1.タイトル画面を作ろう](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/ex1.%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E7%94%BB%E9%9D%A2%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
+- [1.タイトル画面を作ろう](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/+1.%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E7%94%BB%E9%9D%A2%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
 - [2.セーブやロードをしよう](#)
 - [3.他のスクリプトを呼び出そう](#)
