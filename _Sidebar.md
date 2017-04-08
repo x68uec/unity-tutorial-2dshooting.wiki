@@ -9,6 +9,11 @@
 - [5.当たり判定をする](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/5.%E5%BD%93%E3%81%9F%E3%82%8A%E5%88%A4%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B)
 - [6.タイマー表示](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/6.%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%AE%E8%A1%A8%E7%A4%BA)
 
+## 演習
+
+- [課題](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/%E8%87%AA%E7%94%B1%E8%AA%B2%E9%A1%8C)
+- [解答解説](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/%E8%87%AA%E7%94%B1%E8%AA%B2%E9%A1%8C%E8%A7%A3%E8%AA%AC)
+
 # 基本講座
 - [1.タイトル画面を作ろう](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/+1.%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E7%94%BB%E9%9D%A2%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)
 - [2.セーブやロードをしよう](#)
