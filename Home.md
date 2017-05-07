@@ -30,8 +30,9 @@
 |回|タイトル|内容|
 |:--:|:--|:--|
 |1|[タイトル画面を作ろう](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/+1.%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E7%94%BB%E9%9D%A2%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86)|複数Sceneの作成・管理・遷移<br />名前空間|
-|2|セーブやロードをしよう|UserPrefsによるセーブ<br />JSONによるデータ管理|
-|3|他のスクリプトを呼び出そう|GetComponentの応用|
+|2|[音を鳴らそう](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/-2.%E9%9F%B3%E3%82%92%E9%B3%B4%E3%82%89%E3%81%9D%E3%81%86)
+|3|セーブやロードをしよう|UserPrefsによるセーブ<br />JSONによるデータ管理|
+|4|他のスクリプトを呼び出そう|GetComponentの応用|
 
 
 
