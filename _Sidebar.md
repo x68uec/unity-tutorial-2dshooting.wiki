@@ -15,6 +15,7 @@
 - [解答解説](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/%E8%87%AA%E7%94%B1%E8%AA%B2%E9%A1%8C%E8%A7%A3%E8%AA%AC)
     - [第3回](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/%E5%9F%BA%E7%A4%8E%E8%AC%9B%E5%BA%A7%E7%AC%AC3%E5%9B%9E%E8%AA%B2%E9%A1%8C-%E8%A7%A3%E7%AD%94%E8%A7%A3%E8%AA%AC)
     - [第4回](https://github.com/x68uec/unity-tutorial-2dshooting/wiki/%E5%9F%BA%E7%A4%8E%E8%AC%9B%E5%BA%A7%E7%AC%AC4%E5%9B%9E%E8%AA%B2%E9%A1%8C-%E8%A7%A3%E7%AD%94%E8%A7%A3%E8%AA%AC)
+    - [第5回](基礎講座第5回課題-解答解説)
 
 # 基本編
 ## 講座
